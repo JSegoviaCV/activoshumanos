@@ -259,6 +259,12 @@
       $(".mobile-nav__wrapper").toggleClass("expanded");
       $("body").toggleClass("locked");
     });
+    $(".mobile-nav__toggler").on("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        $(this).trigger("click");
+      }
+    });
   }
   // Sidebar
   if ($(".sidebar-btn__toggler").length) {

@@ -26632,3 +26632,20 @@ body.boxed-wrapper .main-header__inner::before {
 /*# sourceMappingURL=insuba.css.map */
 
 
+
+/* Skip to Content Link */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 0;
+  background: var(--insuba-base, #d42324);
+  color: #fff;
+  padding: 10px 20px;
+  z-index: 10000;
+  transition: top 0.3s ease;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0;
+}
