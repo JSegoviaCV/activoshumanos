@@ -1,5 +1,5 @@
 ﻿<!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -40,6 +40,7 @@
     <link rel="stylesheet" href="assets/css/insuba.css">
 
 <body class="custom-cursor">
+    <a href="#main-content" class="skip-link">Saltar al contenido</a>
 
     <div class="custom-cursor__cursor"></div>
     <div class="custom-cursor__cursor-two"></div>
@@ -58,7 +59,7 @@
                         </a>
                     </div><!-- /.main-header__logo -->
                     <div class="main-header__right">
-                        <div class="mobile-nav__btn mobile-nav__toggler">
+                        <div class="mobile-nav__btn mobile-nav__toggler" role="button" tabindex="0" aria-label="Abrir menú de navegación">
                             <span></span>
                             <span></span>
                             <span></span>
@@ -87,7 +88,7 @@
                             </ul>
                         </nav><!-- /.main-header__nav -->
 
-                        <a href="index.html" class="insuba-btn insuba-btn--base main-header__btn">
+                        <a href="#contact" class="insuba-btn insuba-btn--base main-header__btn">
                             <span>Contactar</span>
                             <span class="insuba-btn__icon-box">
                                 <span class="insuba-btn__icon"><i class="fas fa-arrow-right"></i></span>
@@ -100,7 +101,7 @@
 
         </header><!-- /.main-header -->
 
-        <section class="main-slider-three" id="home">
+        <section class="main-slider-three" id="main-content" tabindex="-1">
             <div class="main-slider-three__carousel insuba-owl__carousel insuba-owl__carousel--with-shadow insuba-owl__carousel--basic-nav owl-carousel owl-theme"
                 data-owl-options='{
         "items": 1,
@@ -1828,7 +1829,7 @@
     <div class="mobile-nav__wrapper">
         <div class="mobile-nav__overlay mobile-nav__toggler"></div><!-- /.mobile-nav__overlay -->
         <div class="mobile-nav__content">
-            <span class="mobile-nav__close mobile-nav__toggler"><i class="icon-close"></i></span>
+            <span class="mobile-nav__close mobile-nav__toggler" role="button" tabindex="0" aria-label="Cerrar menú de navegación"><i class="icon-close"></i></span>
             <div class="logo-box logo-retina">
                 <a href="index.html" aria-label="logo image">
                     <img src="assets/images/logo-light.png" width="212" alt="">
@@ -1877,8 +1878,8 @@
         <!-- /.search-popup__overlay -->
         <div class="search-popup__content">
             <form role="search" method="get" class="search-popup__form" action="#">
-                <input type="text" id="search" placeholder="Search Here...">
-                <button type="submit" aria-label="search submit" class="insuba-btn insuba-btn--base">
+                <input type="text" id="search" placeholder="Buscar...">
+                <button type="submit" aria-label="Buscar" class="insuba-btn insuba-btn--base">
                     <i class="icon-search"></i>
                 </button>
             </form>
